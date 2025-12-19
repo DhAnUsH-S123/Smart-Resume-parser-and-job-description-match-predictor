@@ -1,0 +1,46 @@
+{
+  "example1": {
+    "score": 88,
+    "raw_sim": 0.7549627423286438,
+    "resume_phrases": [
+      "john doe software engineer",
+      "years experience",
+      "python nlp pytorch transformers rest apis docker aws built production ml pipelines fine-tuned transformer models",
+      "deployed model endpoints",
+      "docker",
+      "aws"
+    ],
+    "jd_phrases": [
+      "hiring",
+      "nlp engineer",
+      "years experience",
+      "pytorch",
+      "transformers must",
+      "experienced",
+      "docker aws model fine-tuning",
+      "building inference apis"
+    ],
+    "present": [
+      "years experience",
+      "pytorch"
+    ],
+    "missing": [
+      "hiring",
+      "nlp engineer",
+      "transformers must",
+      "experienced",
+      "docker aws model fine-tuning",
+      "building inference apis"
+    ],
+    "top_sentences": [
+      {
+        "sentence": "Software engineer with 3 years experience in Python, NLP, PyTorch, Transformers, REST APIs, Docker, AWS.",
+        "similarity": 0.741894006729126
+      },
+      {
+        "sentence": "Built production ML pipelines, fine-tuned Transformer models, and deployed model endpoints with Docker and AWS.",
+        "similarity": 0.45558640360832214
+      }
+    ]
+  }
+}
